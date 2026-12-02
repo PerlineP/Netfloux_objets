@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 
-class CategoryCtrl implements ControllerInterface
+class CategoryCtrl
 {
   public function manage(): void {}
 }

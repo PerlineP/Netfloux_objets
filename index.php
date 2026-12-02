@@ -1,4 +1,4 @@
-<?php 
+<?php
 
 //On déclare le typage strict.
 declare(strict_types=1);
@@ -8,10 +8,10 @@ session_start(); // Il suffit de le mettre une seule fois comparer à la méthod
 
 // On importe tous les fichiers directement dans index (comparer à la méthode procédurale.
 //Pour traver les routes (car tous les Controller doivent passer par le fichier index).
+require_once 'src/Core/ControllerInterface.php';
 require_once 'src/Controller/CategoryCtrl.php';
 require_once 'src/Controller/MovieCtrl.php';
 require_once 'src/Controller/UserCtrl.php';
-
 require_once 'src/Core/Database.php';
 require_once 'src/Core/Model.php';
 
@@ -39,15 +39,15 @@ $controller = null;
 // Boucle pour comparer et essayer de trouver le bon controller et la  correspondance entre $page et une valeur de $route [] une correspondance 
 
 foreach ($route as $routeValue  =>  $className) {
-// A chaque tour de boucle :
-// $routeValue : Prend comme valeur la clé du tableau route[]
-// $className : Prend comme valeur la valeur de $route[$routeValue]
+  // A chaque tour de boucle :
+  // $routeValue : Prend comme valeur la clé du tableau route[]
+  // $className : Prend comme valeur la valeur de $route[$routeValue]
 
-    if($page === $routeValue) {
-          $controller = new $className();
-          $controller->manage();
-          break;
-    }
+  if ($page === $routeValue) {
+    $controller = new $className();
+    $controller->manage();
+    break;
+  }
 }
 
 
