@@ -1,9 +1,9 @@
-<?php 
+<?php
+
 declare(strict_types=1);
 
 
-class CategoryCtrl {
-  public function manage(): void {
-  }
-
+class CategoryCtrl implements ControllerInterface
+{
+  public function manage(): void {}
 }

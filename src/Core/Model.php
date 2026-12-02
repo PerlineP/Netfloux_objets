@@ -20,7 +20,7 @@ abstract class Model
     {
         try {
  
-            $request = $this->pdo->query('SELECT * FROM' . $this->table);
+            $request = $this->pdo->query('SELECT * FROM ' . $this->table);
             return $request->fetchAll();
  
         } catch (PDOException $e) {

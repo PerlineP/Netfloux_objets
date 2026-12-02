@@ -1,8 +1,11 @@
 <?php
+
 declare(strict_types=1);
 
 
-class CategoryModel {
+class CategoryModel extends Model
+{
 
 
+  protected string $table =  "category";
 }

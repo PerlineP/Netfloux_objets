@@ -18,6 +18,7 @@ require_once 'src/Core/Model.php';
 require_once 'src/Model/CategoryModel.php';
 require_once 'src/Model/MovieModel.php';
 require_once 'src/Model/UserModel.php';
+require_once 'src/Service/OmdbService.php';
 
 // Récupère la valeur à page= dans l'url.
 // Comme $_GET mais ne renvoi  pasd'erreur si  la page n'xiste pas.

@@ -21,9 +21,7 @@ require_once 'src/view/partial/_alert.php';
       <button type="submit" class="btn btn-primary">Se connecter</button>
  
   </form>
- 
 </div>
-
 
 <?php 
 require_once 'src/view/partial/_footer.php';
