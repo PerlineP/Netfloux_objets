@@ -7,7 +7,7 @@ class Database
 
   private static PDO|null $pdo  = null;
 
-  public static function getConnexion(): PDO
+  public static function getConnection(): PDO
   {
 
     if (self::$pdo === null) {
